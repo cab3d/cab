@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="40" viewBox="0 0 161 40" role="img" aria-label="Project Page">
+  <rect x="0.5" y="0.5" width="160" height="39" rx="8" fill="#17645e"/>
+  <g transform="translate(16 11.0) scale(0.75)" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M4.6 7.5h14.8M4.6 16.5h14.8"/></g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="94.1" y="25.5" font-size="15" font-weight="650" fill="#ffffff" text-anchor="middle">Project Page</text>
+  </g>
+</svg>

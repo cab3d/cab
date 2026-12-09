@@ -1,0 +1,11 @@
+# Pinned versions of the original runs (Python 3.13.3, Windows 11, CPU only). The fast path (README) was also checked
+# with these pins on Python 3.13.12, macOS 26 (Apple silicon). On macOS, open3d needs libusb: brew install libusb.
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+open3d==0.20.0
+matplotlib==3.11.2
+igraph==0.11.8
+# Not needed for the fast path; needed to prepare 3DMatch (Predator's fragments are torch-pickled), to compute
+# FCGF features (acpr.fcgf_net) and for the GPU timing (gpu/):
+# torch==2.14.1

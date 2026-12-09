@@ -1,0 +1,35 @@
+# datasets and downloads (not redistributed; see README)
+data/
+third_party/
+# per-pair logs can be imported from an authorized archive or rebuilt
+logs/
+# GPU timing bundles (dataset-derived correspondences, never published; see gpu/README.md)
+gpu_bundle*/
+gpu_bundle*.zip
+# paper sources are kept private; scripts/paper_assets.py writes paper/numbers.tex, paper/tables/ and paper/figures/
+paper/
+# run status files and console captures
+audit/live_passive_status.txt
+audit/live_passive_*.log
+*_stdout.txt
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentials, local environments and run products
+.env
+.env.*
+*.pem
+*.key
+.ipynb_checkpoints/
+.pytest_cache/
+dist/
+*.log

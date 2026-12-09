@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acpr"
+version = "1.0.0"
+description = "Correspondence-adaptive budgets with calibrated risk for robust point cloud registration (research code)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Aleix Francia Albert" }, { name = "Neil De La Fuente" }]
+keywords = ["point cloud registration", "3DMatch", "KITTI", "conformal risk control", "Learn-then-Test"]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "open3d>=0.18",
+    "matplotlib>=3.8",
+    "igraph>=0.10",  # MAC's maximal-clique search (acpr.mac)
+]
+
+[project.optional-dependencies]
+prepare = ["torch"]  # data preparation, FCGF features (acpr.fcgf_net) and the GPU timing (gpu/)
+
+[project.urls]
+Repository = "https://github.com/cab3d/cab"
+Homepage = "https://cab3d.github.io/"
+
+# acpr locates data/, logs/ and results/ relative to its source tree (acpr.PROJECT_ROOT), so install it editable:
+# pip install -e .
+[tool.setuptools.packages.find]
+where = ["src"]

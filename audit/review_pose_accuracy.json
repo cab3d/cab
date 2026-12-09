@@ -1,0 +1,72 @@
+{
+ "sc2": {
+  "ladder": [
+   500,
+   4000
+  ],
+  "n": 1976,
+  "both_registered": 1839,
+  "stopped_early_and_both": 1082,
+  "all_both": {
+   "full_rre_med": 1.6505,
+   "cab_rre_med": 1.6605,
+   "full_rte_cm_med": 3.71,
+   "cab_rte_cm_med": 3.7760000000000002
+  },
+  "early_both": {
+   "full_rre_med": 1.3838,
+   "cab_rre_med": 1.4069,
+   "full_rte_cm_med": 2.6095,
+   "cab_rte_cm_med": 2.7075
+  },
+  "lost": 0,
+  "gained": 0
+ },
+ "turbo": {
+  "ladder": [
+   500,
+   4000
+  ],
+  "n": 1976,
+  "both_registered": 1836,
+  "stopped_early_and_both": 1259,
+  "all_both": {
+   "full_rre_med": 1.6517499999999998,
+   "cab_rre_med": 1.6763,
+   "full_rte_cm_med": 3.7285,
+   "cab_rte_cm_med": 3.842
+  },
+  "early_both": {
+   "full_rre_med": 1.4629,
+   "cab_rre_med": 1.5068,
+   "full_rte_cm_med": 2.938,
+   "cab_rte_cm_med": 2.955
+  },
+  "lost": 0,
+  "gained": 0
+ },
+ "mac": {
+  "ladder": [
+   500,
+   2000,
+   4000
+  ],
+  "n": 1976,
+  "both_registered": 1828,
+  "stopped_early_and_both": 1260,
+  "all_both": {
+   "full_rre_med": 1.58685,
+   "cab_rre_med": 1.61225,
+   "full_rte_cm_med": 3.566,
+   "cab_rte_cm_med": 3.6065
+  },
+  "early_both": {
+   "full_rre_med": 1.4201,
+   "cab_rre_med": 1.4414,
+   "full_rte_cm_med": 2.8000000000000003,
+   "cab_rte_cm_med": 2.852
+  },
+  "lost": 2,
+  "gained": 0
+ }
+}

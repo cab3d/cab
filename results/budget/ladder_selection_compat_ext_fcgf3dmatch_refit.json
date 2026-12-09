@@ -1,0 +1,1082 @@
+{
+ "sc2": {
+  "candidates": [
+   {
+    "ladder": "250-2000-4000",
+    "policy": "mdp",
+    "fit_param": 0.0,
+    "fit_s": 1.387635291783739,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.388738476760187,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.388738476760187,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.3951670753518608,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.3951670753518608,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "x4",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.4674424298118964,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "x4",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.4674424298118964,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.4674424298118964,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.4674424298118964,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.4925835781689105,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.4925835781689105,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-2000-4000",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.7386095488260518,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-2000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.7386095488260518,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.7,
+      0.97,
+      0.5
+     ]
+    },
+    "fit_s": 1.8112192112672398,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.5,
+      0.97,
+      0.5
+     ]
+    },
+    "fit_s": 1.825958632394067,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.8315360948356374,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.8315360948356374,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.469457717456187,
+      6.492701879338802
+     ],
+     "lambdas": [
+      0.5,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 1.831643267136067,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.847097895304896,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.847097895304896,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "doubling",
+    "policy": "threshold",
+    "fit_param": 0.85,
+    "fit_s": 1.848280397886977,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "doubling",
+    "policy": "giveup",
+    "fit_param": [
+     0.85,
+     0.0
+    ],
+    "fit_s": 1.848280397886977,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "x4",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.6,
+      0.97,
+      0.5
+     ]
+    },
+    "fit_s": 1.8954942082156452,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.6,
+      0.97,
+      0.5
+     ]
+    },
+    "fit_s": 1.8954942082156452,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.469457717456187,
+      6.492701879338802
+     ],
+     "lambdas": [
+      0.6,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 2.2739274603285544,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.75,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 2.294094256572469,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-2000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.5,
+      0.96,
+      0.99
+     ]
+    },
+    "fit_s": 2.4233314671358945,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "doubling",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.7,
+      0.97,
+      0.5
+     ]
+    },
+    "fit_s": 2.4330078035207134,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "full",
+    "policy": "threshold",
+    "fit_param": 1.01,
+    "fit_s": 2.831688098122189,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "full",
+    "policy": "mondrian",
+    "fit_param": null,
+    "fit_s": 2.831688098122189,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 2.9114761840373746,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 2.9719920992957785,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 3.0120089255867066,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "x4",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 3.1697086823941234,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 3.1697086823941234,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 3.7901104443662064,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 3.9878270274645513,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "doubling",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 4.088359769013883,
+    "fit_risk": 0.0
+   }
+  ],
+  "selected": {
+   "marginal": {
+    "ladder": "full",
+    "policy": "threshold",
+    "param": 1.01,
+    "val_s": 2.7977161745882766,
+    "val_rr": 0.76,
+    "val_risk": 0.0,
+    "fit_s": 1.387635291783739,
+    "chosen": {
+     "ladder": "250-2000-4000",
+     "policy": "mdp"
+    },
+    "fallback": true
+   },
+   "mondrian": {
+    "ladder": "250-500-4000",
+    "policy": "mondrian",
+    "param": {
+     "edges": [
+      5.419056800249664,
+      6.489685837308786
+     ],
+     "lambdas": [
+      0.6,
+      0.97,
+      0.99
+     ]
+    },
+    "val_s": 2.0753754483922626,
+    "val_rr": 0.7607843137254902,
+    "val_risk": 0.0,
+    "fit_s": 1.8112192112672398,
+    "chosen": {
+     "ladder": "250-500-4000",
+     "policy": "mondrian"
+    },
+    "fallback": false
+   }
+  },
+  "test": {
+   "fcgf_3DMatch": {
+    "marginal": {
+     "rr": 0.9236453201970444,
+     "s": 2.6469505566505975,
+     "risk": 0.0,
+     "delta_rr": 0.0,
+     "ub95": 0.0,
+     "non_inferior": true,
+     "mcnemar_p": 1.0,
+     "speedup": 1.0,
+     "speedup_ci": [
+      1.0,
+      1.0
+     ],
+     "ops_ratio": 1.0,
+     "ops_ratio_ci": [
+      1.0,
+      1.0
+     ],
+     "gains": 0,
+     "losses": 0,
+     "stop_hist": [
+      812
+     ]
+    },
+    "mondrian": {
+     "rr": 0.9224137931034483,
+     "s": 1.4287138171182987,
+     "risk": 0.0024630541871921183,
+     "delta_rr": 0.0012315270935960854,
+     "ub95": 0.0049261083743842304,
+     "non_inferior": true,
+     "mcnemar_p": 1.0,
+     "speedup": 1.8526807292936174,
+     "speedup_ci": [
+      1.7348187271323907,
+      1.9899499517523425
+     ],
+     "ops_ratio": 2.053558980991225,
+     "ops_ratio_ci": [
+      1.9084590173441112,
+      2.2198258480717334
+     ],
+     "gains": 1,
+     "losses": 2,
+     "stop_hist": [
+      365,
+      78,
+      369
+     ]
+    },
+    "full": {
+     "rr": 0.9236453201970444,
+     "s": 2.6469505566505975
+    }
+   },
+   "fcgf_3DLoMatch": {
+    "marginal": {
+     "rr": 0.5735129068462402,
+     "s": 2.2891006015712727,
+     "risk": 0.0,
+     "delta_rr": 0.0,
+     "ub95": 0.0,
+     "non_inferior": true,
+     "mcnemar_p": 1.0,
+     "speedup": 1.0,
+     "speedup_ci": [
+      1.0,
+      1.0
+     ],
+     "ops_ratio": 1.0,
+     "ops_ratio_ci": [
+      1.0,
+      1.0
+     ],
+     "gains": 0,
+     "losses": 0,
+     "stop_hist": [
+      891
+     ]
+    },
+    "mondrian": {
+     "rr": 0.5735129068462402,
+     "s": 2.257797989337769,
+     "risk": 0.0,
+     "delta_rr": 0.0,
+     "ub95": 0.0,
+     "non_inferior": true,
+     "mcnemar_p": 1.0,
+     "speedup": 1.013864221857459,
+     "speedup_ci": [
+      0.9944708931280208,
+      1.0347048056718722
+     ],
+     "ops_ratio": 1.0705691222932758,
+     "ops_ratio_ci": [
+      1.0492963669421347,
+      1.095567961321432
+     ],
+     "gains": 0,
+     "losses": 0,
+     "stop_hist": [
+      72,
+      38,
+      781
+     ]
+    },
+    "full": {
+     "rr": 0.5735129068462402,
+     "s": 2.2891006015712727
+    }
+   }
+  }
+ },
+ "turbo": {
+  "candidates": [
+   {
+    "ladder": "250-2000-4000",
+    "policy": "mdp",
+    "fit_param": 0.0,
+    "fit_s": 2.6369662753523,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "threshold",
+    "fit_param": 0.94,
+    "fit_s": 2.9697990936619445,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.94,
+     0.0
+    ],
+    "fit_s": 2.9697990936619445,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "threshold",
+    "fit_param": 0.93,
+    "fit_s": 3.020413732394607,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.93,
+     0.0
+    ],
+    "fit_s": 3.020413732394607,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "threshold",
+    "fit_param": 0.93,
+    "fit_s": 3.0228764793426333,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.93,
+     0.0
+    ],
+    "fit_s": 3.0228764793426333,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "x4",
+    "policy": "threshold",
+    "fit_param": 0.93,
+    "fit_s": 3.10372427746474,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "x4",
+    "policy": "giveup",
+    "fit_param": [
+     0.93,
+     0.0
+    ],
+    "fit_s": 3.10372427746474,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "threshold",
+    "fit_param": 0.93,
+    "fit_s": 3.10372427746474,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.93,
+     0.0
+    ],
+    "fit_s": 3.10372427746474,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 3.2716399105633207,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.486171458551788,
+      6.495743709711081
+     ],
+     "lambdas": [
+      0.5,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 3.3345309643194785,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "x4",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 3.4079888967136074,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 3.4079888967136074,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.98,
+      0.5
+     ]
+    },
+    "fit_s": 3.543651298826275,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-2000-4000",
+    "policy": "threshold",
+    "fit_param": 0.93,
+    "fit_s": 3.740486511737206,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-2000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.93,
+     0.0
+    ],
+    "fit_s": 3.740486511737206,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "threshold",
+    "fit_param": 0.93,
+    "fit_s": 3.821415853756316,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.93,
+     0.0
+    ],
+    "fit_s": 3.821415853756316,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "threshold",
+    "fit_param": 0.93,
+    "fit_s": 3.9132045565729725,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "giveup",
+    "fit_param": [
+     0.93,
+     0.0
+    ],
+    "fit_s": 3.9132045565729725,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "250-2000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 4.044167588028316,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.486171458551788,
+      6.495743709711081
+     ],
+     "lambdas": [
+      0.6,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 4.170399926761024,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.96,
+      0.5
+     ]
+    },
+    "fit_s": 4.18453398098608,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "doubling",
+    "policy": "threshold",
+    "fit_param": 0.94,
+    "fit_s": 4.207670747887555,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "doubling",
+    "policy": "giveup",
+    "fit_param": [
+     0.94,
+     0.0
+    ],
+    "fit_s": 4.207670747887555,
+    "fit_risk": 0.004694835680751174
+   },
+   {
+    "ladder": "doubling",
+    "policy": "mondrian",
+    "fit_param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.97,
+      0.5
+     ]
+    },
+    "fit_s": 4.63130900446032,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "full",
+    "policy": "threshold",
+    "fit_param": 1.01,
+    "fit_s": 4.9644815176058,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "full",
+    "policy": "mondrian",
+    "fit_param": null,
+    "fit_s": 4.9644815176058,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 5.172471771126676,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 5.314910716666888,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-500-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 5.483129710563507,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "x4",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 5.84218292230023,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 5.84218292230023,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "500-2000-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 6.939322501878318,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "250-1000-2000-4000",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 7.4665947075116605,
+    "fit_risk": 0.0
+   },
+   {
+    "ladder": "doubling",
+    "policy": "mdp",
+    "fit_param": -1.0,
+    "fit_s": 7.777252646948491,
+    "fit_risk": 0.0
+   }
+  ],
+  "selected": {
+   "marginal": {
+    "ladder": "full",
+    "policy": "threshold",
+    "param": 1.01,
+    "val_s": 4.880896337254894,
+    "val_rr": 0.7592156862745097,
+    "val_risk": 0.0,
+    "fit_s": 2.6369662753523,
+    "chosen": {
+     "ladder": "250-2000-4000",
+     "policy": "mdp"
+    },
+    "fallback": true
+   },
+   "mondrian": {
+    "ladder": "250-4000",
+    "policy": "mondrian",
+    "param": {
+     "edges": [
+      5.427880425130095,
+      6.4947555702322655
+     ],
+     "lambdas": [
+      0.6,
+      0.94,
+      0.98
+     ]
+    },
+    "val_s": 3.3275041669804213,
+    "val_rr": 0.76,
+    "val_risk": 0.0,
+    "fit_s": 3.2716399105633207,
+    "chosen": {
+     "ladder": "250-4000",
+     "policy": "mondrian"
+    },
+    "fallback": false
+   }
+  },
+  "test": {
+   "fcgf_3DMatch": {
+    "marginal": {
+     "rr": 0.9211822660098522,
+     "s": 5.155407079309124,
+     "risk": 0.0,
+     "delta_rr": 0.0,
+     "ub95": 0.0,
+     "non_inferior": true,
+     "mcnemar_p": 1.0,
+     "speedup": 1.0,
+     "speedup_ci": [
+      1.0,
+      1.0
+     ],
+     "ops_ratio": 1.0,
+     "ops_ratio_ci": [
+      1.0,
+      1.0
+     ],
+     "gains": 0,
+     "losses": 0,
+     "stop_hist": [
+      812
+     ]
+    },
+    "mondrian": {
+     "rr": 0.9174876847290641,
+     "s": 2.184559536198868,
+     "risk": 0.003694581280788177,
+     "delta_rr": 0.003694581280788145,
+     "ub95": 0.007389162561576401,
+     "non_inferior": true,
+     "mcnemar_p": 0.25,
+     "speedup": 2.3599297679382674,
+     "speedup_ci": [
+      2.1797698480044847,
+      2.576093012261045
+     ],
+     "ops_ratio": 2.572989357790158,
+     "ops_ratio_ci": [
+      2.369429077892553,
+      2.8132269940656607
+     ],
+     "gains": 0,
+     "losses": 3,
+     "stop_hist": [
+      508,
+      304
+     ]
+    },
+    "full": {
+     "rr": 0.9211822660098522,
+     "s": 5.155407079309124
+    }
+   },
+   "fcgf_3DLoMatch": {
+    "marginal": {
+     "rr": 0.5802469135802469,
+     "s": 4.695058461279359,
+     "risk": 0.0,
+     "delta_rr": 0.0,
+     "ub95": 0.0,
+     "non_inferior": true,
+     "mcnemar_p": 1.0,
+     "speedup": 1.0,
+     "speedup_ci": [
+      1.0,
+      1.0
+     ],
+     "ops_ratio": 1.0,
+     "ops_ratio_ci": [
+      1.0,
+      1.0
+     ],
+     "gains": 0,
+     "losses": 0,
+     "stop_hist": [
+      891
+     ]
+    },
+    "mondrian": {
+     "rr": 0.5791245791245792,
+     "s": 4.364525999438703,
+     "risk": 0.001122334455667789,
+     "delta_rr": 0.001122334455667784,
+     "ub95": 0.0033670033670033517,
+     "non_inferior": true,
+     "mcnemar_p": 1.0,
+     "speedup": 1.075731582738461,
+     "speedup_ci": [
+      1.0520184176845513,
+      1.1011368486240516
+     ],
+     "ops_ratio": 1.1195330715833156,
+     "ops_ratio_ci": [
+      1.0944124716345562,
+      1.1468418818304411
+     ],
+     "gains": 0,
+     "losses": 1,
+     "stop_hist": [
+      120,
+      771
+     ]
+    },
+    "full": {
+     "rr": 0.5802469135802469,
+     "s": 4.695058461279359
+    }
+   }
+  }
+ }
+}

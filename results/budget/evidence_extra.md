@@ -1,0 +1,34 @@
+# Additional evidence (compatibility order)
+
+- fpfh_indoor sc2 v2_blind_hi: group risks (CAB) 0.00% (n=501), 0.00% (n=698), 0.22% (n=893); worst-case mixture CAB 0.22%, marginal 0.72%; scenes: max risk 0.62%, speed-up 1.29-3.60x
+- fpfh_indoor sc2 v2_blind_lo: group risks (CAB) 0.00% (n=634), 0.00% (n=250), 0.00% (n=24); worst-case mixture CAB 0.00%, marginal 1.20%; scenes: max risk 0.00%, speed-up 0.93-1.06x
+- fpfh_indoor sc2 3DMatch: group risks (CAB) 0.00% (n=467), 0.18% (n=542), 0.16% (n=614); worst-case mixture CAB 0.18%, marginal 1.66%; scenes: max risk 1.85%, speed-up 1.37-2.02x
+- fpfh_indoor sc2 3DLoMatch: group risks (CAB) 0.07% (n=1393), 0.00% (n=348), 0.00% (n=40); worst-case mixture CAB 0.07%, marginal 0.07%; scenes: max risk 0.19%, speed-up 0.93-1.04x
+- fpfh_indoor sc2 3DMatch: re-fitted controller (10 resamples): speed-up 1.55 [1.49, 1.57], risk max 0.12%
+- fpfh_indoor sc2 3DLoMatch: re-fitted controller (10 resamples): speed-up 0.97 [0.96, 0.98], risk max 0.11%
+- fpfh_indoor turbo v2_blind_hi: group risks (CAB) 0.00% (n=503), 0.14% (n=695), 0.00% (n=894); worst-case mixture CAB 0.14%, marginal 0.72%; scenes: max risk 0.49%, speed-up 1.29-2.68x
+- fpfh_indoor turbo v2_blind_lo: group risks (CAB) 0.00% (n=636), 0.00% (n=248), 0.00% (n=24); worst-case mixture CAB 0.00%, marginal 0.40%; scenes: max risk 0.00%, speed-up 0.96-1.07x
+- fpfh_indoor turbo 3DMatch: group risks (CAB) 0.00% (n=476), 0.56% (n=538), 0.00% (n=609); worst-case mixture CAB 0.56%, marginal 1.12%; scenes: max risk 1.85%, speed-up 1.34-1.73x
+- fpfh_indoor turbo 3DLoMatch: group risks (CAB) 0.07% (n=1398), 0.00% (n=344), 0.00% (n=39); worst-case mixture CAB 0.07%, marginal 0.72%; scenes: max risk 2.04%, speed-up 0.95-1.03x
+- fpfh_indoor turbo 3DMatch: re-fitted controller (10 resamples): speed-up 1.26 [1.07, 1.49], risk max 0.31%
+- fpfh_indoor turbo 3DLoMatch: re-fitted controller (10 resamples): speed-up 0.96 [0.95, 0.97], risk max 0.06%
+- fpfh_kitti sc2 kitti_raw_blind: group risks (CAB) 0.16% (n=610), 0.00% (n=437), 0.00% (n=263); worst-case mixture CAB 0.16%, marginal 0.66%; scenes: max risk 3.33%, speed-up 0.75-3.30x
+- fpfh_kitti sc2 kitti_test: group risks (CAB) 0.00% (n=237), 0.49% (n=204), 0.00% (n=114); worst-case mixture CAB 0.49%, marginal 0.88%; scenes: max risk 0.33%, speed-up 1.05-1.33x
+- fpfh_kitti sc2 kitti_test: re-fitted controller (10 resamples): speed-up 1.18 [1.11, 1.36], risk max 1.08%
+- fpfh_kitti turbo kitti_raw_blind: group risks (CAB) 0.16% (n=611), 0.67% (n=446), 0.00% (n=253); worst-case mixture CAB 0.67%, marginal 0.82%; scenes: max risk 4.35%, speed-up 0.73-3.02x
+- fpfh_kitti turbo kitti_test: group risks (CAB) 0.42% (n=240), 0.51% (n=197), 0.00% (n=118); worst-case mixture CAB 0.51%, marginal 1.67%; scenes: max risk 0.65%, speed-up 1.04-1.30x
+- fpfh_kitti turbo kitti_test: re-fitted controller (10 resamples): speed-up 1.21 [1.09, 1.36], risk max 0.90%
+- fcgf_indoor sc2 fcgfown_3DMatch: group risks (CAB) 1.62% (n=432), 0.00% (n=720), 0.00% (n=471); worst-case mixture CAB 1.62%, marginal 3.24%; scenes: max risk 1.30%, speed-up 1.02-1.10x
+- fcgf_indoor sc2 fcgfown_3DLoMatch: group risks (CAB) 0.52% (n=1527), 0.00% (n=242), 0.00% (n=12); worst-case mixture CAB 0.52%, marginal 2.48%; scenes: max risk 1.38%, speed-up 1.00-1.20x
+- fcgf_indoor sc2 fcgfown_3DMatch: re-fitted controller (10 resamples): speed-up 1.06 [1.02, 1.09], risk max 0.62%
+- fcgf_indoor sc2 fcgfown_3DLoMatch: re-fitted controller (10 resamples): speed-up 1.14 [1.09, 1.20], risk max 0.56%
+- fcgf_indoor turbo fcgfown_3DMatch: group risks (CAB) 2.10% (n=428), 0.00% (n=718), 0.00% (n=477); worst-case mixture CAB 2.10%, marginal 2.80%; scenes: max risk 1.30%, speed-up 1.01-1.09x
+- fcgf_indoor turbo fcgfown_3DLoMatch: group risks (CAB) 0.46% (n=1524), 0.00% (n=244), 0.00% (n=13); worst-case mixture CAB 0.46%, marginal 2.46%; scenes: max risk 1.38%, speed-up 0.97-1.16x
+- fcgf_indoor turbo fcgfown_3DMatch: re-fitted controller (10 resamples): speed-up 1.06 [1.01, 1.08], risk max 0.74%
+- fcgf_indoor turbo fcgfown_3DLoMatch: re-fitted controller (10 resamples): speed-up 1.14 [1.06, 1.18], risk max 0.73%
+- fcgf_kitti sc2 fcgfown_kitti_raw_blind: group risks (CAB) 0.00% (n=0), 0.00% (n=0), 0.00% (n=203); worst-case mixture CAB 0.00%, marginal 0.00%; scenes: max risk 0.00%, speed-up 1.00-1.00x
+- fcgf_kitti sc2 fcgfown_kitti_test: group risks (CAB) 0.00% (n=0), 0.00% (n=0), 0.00% (n=555); worst-case mixture CAB 0.00%, marginal 0.00%; scenes: max risk 0.00%, speed-up 1.00-1.00x
+- fcgf_kitti sc2 fcgfown_kitti_test: re-fitted controller (10 resamples): speed-up 1.00 [1.00, 1.00], risk max 0.00%
+- fcgf_kitti turbo fcgfown_kitti_raw_blind: group risks (CAB) 0.00% (n=0), 0.00% (n=0), 0.00% (n=203); worst-case mixture CAB 0.00%, marginal 0.00%; scenes: max risk 0.00%, speed-up 1.00-1.00x
+- fcgf_kitti turbo fcgfown_kitti_test: group risks (CAB) 0.00% (n=0), 0.00% (n=0), 0.00% (n=555); worst-case mixture CAB 0.00%, marginal 0.00%; scenes: max risk 0.00%, speed-up 1.00-1.00x
+- fcgf_kitti turbo fcgfown_kitti_test: re-fitted controller (10 resamples): speed-up 1.00 [1.00, 1.00], risk max 0.00%
