@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <a href="https://cab3d.github.io/"><img src="assets/readme/title.svg" alt="Not All Pairs Need All Correspondences" width="680"></a>
@@ -7,6 +8,8 @@
 <a href="https://es.linkedin.com/in/aleixfrancia">Aleix Francia Albert</a><sup>1</sup>&emsp;&emsp;<a href="https://ch.linkedin.com/in/neil-de-la-fuente/es">Neil De La Fuente</a><sup>2</sup>
 
 <sup>1</sup> Independent researcher &nbsp;·&nbsp; <sup>2</sup> ETH Zürich
+
+<img width="448" height="280" alt="cab3d-rose" src="https://github.com/user-attachments/assets/57cf12cd-3739-4422-bde0-4c7fd0216434" />
 
 <br>
 
