@@ -9,7 +9,8 @@
 
 <sup>1</sup> Independent researcher &nbsp;·&nbsp; <sup>2</sup> ETH Zürich
 
-<img width="448" height="280" alt="cab3d-rose" src="https://github.com/user-attachments/assets/57cf12cd-3739-4422-bde0-4c7fd0216434" />
+<img width="720" height="432" alt="cab3d-rose (1)" src="https://github.com/user-attachments/assets/1003e3d7-9458-4f59-bcaa-14602d270f62" />
+
 
 <br>
 
